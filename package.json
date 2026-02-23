@@ -1,0 +1,13 @@
+{
+  "name": "cuicani-erp-core",
+  "version": "0.1.0",
+  "description": "Core domain logic starter for Cuicani mobile ERP",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
